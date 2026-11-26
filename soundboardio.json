@@ -1,0 +1,59 @@
+{
+  "name": "Cikán v práci",
+  "shortName": "Cikán v práci",
+  "description": "Cikán v práci",
+  "color": "#8b0000",
+  "lang": "cs",
+  "author": {
+    "name": "Vikvoch",
+    "url": ""
+  },
+  "version": "1.0.0",
+  "rootUrl": "sounds/",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "tiles": [
+    {
+      "name": "Ahoj",
+      "filename": "ahoj.mp3"
+    },
+    {
+      "name": "Ja chci domů",
+      "filename": "ja-chci-domu.mp3"
+    },
+    {
+      "name": "Je to strašný",
+      "filename": "je-to-strasny.mp3"
+    },
+    {
+      "name": "Končim v 9",
+      "filename": "koncim-v-9.mp3"
+    },
+    {
+      "name": "Nekoukej",
+      "filename": "nekoukej.mp3"
+    },
+    {
+      "name": "Pomalu utíká",
+      "filename": "pomalu-utika.mp3"
+    },
+    {
+      "name": "V práci",
+      "filename": "v-praci.mp3"
+    },
+    {
+      "name": "Zdechnu na ruce",
+      "filename": "zdechnu-na-ruce.mp3"
+    }
+  ]
+}
